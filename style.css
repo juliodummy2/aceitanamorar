@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+#conteudo {
+    text-align: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #333;
+    margin-bottom: 30px;
+}
+
+.caixa-estrutura {
+    display: flex;
+    justify-content: space-around;
+    width: 300px;
+    margin: 0 auto;
+}
+
+.btn {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#btnSim {
+    background-color: #4CAF50;
+    color: white;
+}
+
+#btnSim:hover {
+    background-color: #45a049;
+}
+
+#btnNao {
+    background-color: #f44336;
+    color: white;
+    position: relative;
+}
+
+#btnNao:hover {
+    background-color: #da190b;
+}
